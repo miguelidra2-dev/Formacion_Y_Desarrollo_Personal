@@ -4,74 +4,75 @@ import java.time.LocalDate;
 import java.util.Objects;
 
 public class Certificado {
-    private Long idCertificado;
-    private Long empleadoId;
-    private Long capacitacionId;
-    private LocalDate fechaEmision;
-    private String codigoVerificacion;
-    private String estado;
-    private String firmaDigital;
-    private String urlDocumento;
+    private Long certificateId;
+    private Long employeeId;
+    private Long trainingId;
+    private LocalDate issueDate;
+    private String verificationCode;
+    private String status;
+    private String digitalSignature;
+    private String documentUrl;
 
-
+    // Empty constructor
     public Certificado() {}
 
-
-    public Certificado(Long idCertificado, Long empleadoId, Long capacitacionId,
-                       LocalDate fechaEmision, String codigoVerificacion,
-                       String estado, String firmaDigital, String urlDocumento) {
-        this.idCertificado = idCertificado;
-        this.empleadoId = empleadoId;
-        this.capacitacionId = capacitacionId;
-        this.fechaEmision = fechaEmision;
-        this.codigoVerificacion = codigoVerificacion;
-        this.estado = estado;
-        this.firmaDigital = firmaDigital;
-        this.urlDocumento = urlDocumento;
+    // Constructor with parameters
+    public Certificado(Long certificateId, Long employeeId, Long trainingId,
+                       LocalDate issueDate, String verificationCode,
+                       String status, String digitalSignature, String documentUrl) {
+        this.certificateId = certificateId;
+        this.employeeId = employeeId;
+        this.trainingId = trainingId;
+        this.issueDate = issueDate;
+        this.verificationCode = verificationCode;
+        this.status = status;
+        this.digitalSignature = digitalSignature;
+        this.documentUrl = documentUrl;
     }
 
-    public Long getIdCertificado() { return idCertificado; }
-    public void setIdCertificado(Long idCertificado) { this.idCertificado = idCertificado; }
+    // Getters and Setters
+    public Long getCertificateId() { return certificateId; }
+    public void setCertificateId(Long certificateId) { this.certificateId = certificateId; }
 
-    public Long getEmpleadoId() { return empleadoId; }
-    public void setEmpleadoId(Long empleadoId) { this.empleadoId = empleadoId; }
+    public Long getEmployeeId() { return employeeId; }
+    public void setEmployeeId(Long employeeId) { this.employeeId = employeeId; }
 
-    public Long getCapacitacionId() { return capacitacionId; }
-    public void setCapacitacionId(Long capacitacionId) { this.capacitacionId = capacitacionId; }
+    public Long getTrainingId() { return trainingId; }
+    public void setTrainingId(Long trainingId) { this.trainingId = trainingId; }
 
-    public LocalDate getFechaEmision() { return fechaEmision; }
-    public void setFechaEmision(LocalDate fechaEmision) { this.fechaEmision = fechaEmision; }
+    public LocalDate getIssueDate() { return issueDate; }
+    public void setIssueDate(LocalDate issueDate) { this.issueDate = issueDate; }
 
-    public String getCodigoVerificacion() { return codigoVerificacion; }
-    public void setCodigoVerificacion(String codigoVerificacion) { this.codigoVerificacion = codigoVerificacion; }
+    public String getVerificationCode() { return verificationCode; }
+    public void setVerificationCode(String verificationCode) { this.verificationCode = verificationCode; }
 
-    public String getEstado() { return estado; }
-    public void setEstado(String estado) { this.estado = estado; }
+    public String getStatus() { return status; }
+    public void setStatus(String status) { this.status = status; }
 
-    public String getFirmaDigital() { return firmaDigital; }
-    public void setFirmaDigital(String firmaDigital) { this.firmaDigital = firmaDigital; }
+    public String getDigitalSignature() { return digitalSignature; }
+    public void setDigitalSignature(String digitalSignature) { this.digitalSignature = digitalSignature; }
 
-    public String getUrlDocumento() { return urlDocumento; }
-    public void setUrlDocumento(String urlDocumento) { this.urlDocumento = urlDocumento; }
+    public String getDocumentUrl() { return documentUrl; }
+    public void setDocumentUrl(String documentUrl) { this.documentUrl = documentUrl; }
 
-
+    // hashCode
     @Override
     public int hashCode() {
-        return Objects.hash(idCertificado, codigoVerificacion);
+        return Objects.hash(certificateId, verificationCode);
     }
 
     // toString
     @Override
     public String toString() {
         return "Certificado{" +
-                "idCertificado=" + idCertificado +
-                ", empleadoId=" + empleadoId +
-                ", capacitacionId=" + capacitacionId +
-                ", fechaEmision=" + fechaEmision +
-                ", codigoVerificacion='" + codigoVerificacion + '\'' +
-                ", estado='" + estado + '\'' +
-                ", firmaDigital='" + firmaDigital + '\'' +
-                ", urlDocumento='" + urlDocumento + '\'' +
+                "certificateId=" + certificateId +
+                ", employeeId=" + employeeId +
+                ", trainingId=" + trainingId +
+                ", issueDate=" + issueDate +
+                ", verificationCode='" + verificationCode + '\'' +
+                ", status='" + status + '\'' +
+                ", digitalSignature='" + digitalSignature + '\'' +
+                ", documentUrl='" + documentUrl + '\'' +
                 '}';
     }
 }

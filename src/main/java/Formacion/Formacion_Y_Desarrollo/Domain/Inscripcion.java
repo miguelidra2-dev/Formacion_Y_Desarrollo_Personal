@@ -3,75 +3,48 @@ package Formacion.Formacion_Y_Desarrollo.Domain;
 import java.util.Date;
 
 public class Inscripcion {
-    private int idInscripcion;
-    private int idEmpleado;
-    private int idCurso;
-    private Date fechaInscripcion;
-    private String estado;
+    private int enrollmentId;
+    private int employeeId;
+    private int courseId;
+    private Date enrollmentDate;
+    private String status;
 
     public Inscripcion() {}
 
-    public Inscripcion(int idInscripcion, int idEmpleado, int idCurso, Date fechaInscripcion, String estado){
-        this.idInscripcion = idInscripcion;
-        this.idEmpleado = idEmpleado;
-        this.idCurso = idCurso;
-        this.fechaInscripcion = fechaInscripcion;
-        this.estado = estado;
+    public Inscripcion(int enrollmentId, int employeeId, int courseId, Date enrollmentDate, String status) {
+        this.enrollmentId = enrollmentId;
+        this.employeeId = employeeId;
+        this.courseId = courseId;
+        this.enrollmentDate = enrollmentDate;
+        this.status = status;
     }
 
-    public int getIdInscripcion() {
-        return idInscripcion;
-    }
+    public int getEnrollmentId() { return enrollmentId; }
+    public void setEnrollmentId(int enrollmentId) { this.enrollmentId = enrollmentId; }
 
-    public void setIdInscripcion(int idInscripcion) {
-        this.idInscripcion = idInscripcion;
-    }
+    public int getEmployeeId() { return employeeId; }
+    public void setEmployeeId(int employeeId) { this.employeeId = employeeId; }
 
-    public int getIdEmpleado() {
-        return idEmpleado;
-    }
+    public int getCourseId() { return courseId; }
+    public void setCourseId(int courseId) { this.courseId = courseId; }
 
-    public void setIdEmpleado(int idEmpleado) {
-        this.idEmpleado = idEmpleado;
-    }
+    public Date getEnrollmentDate() { return enrollmentDate; }
+    public void setEnrollmentDate(Date enrollmentDate) { this.enrollmentDate = enrollmentDate; }
 
-    public int getIdCurso() {
-        return idCurso;
-    }
+    public String getStatus() { return status; }
+    public void setStatus(String status) { this.status = status; }
 
-    public void setIdCurso(int idCurso) {
-        this.idCurso = idCurso;
-    }
-
-    public Date getFechaInscripcion() {
-        return fechaInscripcion;
-    }
-
-    public void setFechaInscripcion(Date fechaInscripcion) {
-        this.fechaInscripcion = fechaInscripcion;
-    }
-
-    public String getEstado() {
-        return estado;
-    }
-
-    public void setEstado(String estado) {
-        this.estado = estado;
-    }
-
-    public void cancelarInscripcion(){}
-
-    public void confrimarInscripcion(){}
+    public void cancelEnrollment() {}
+    public void confirmEnrollment() {}
 
     @Override
     public String toString() {
-        return "Inscripcion{"+
-                ",idInscripcion =" + idInscripcion +
-                ",idEmpleado =" +idEmpleado +
-                ",idCurso  =" +idCurso +
-                ",fechaInscripcion = " +fechaInscripcion +
-                ",estado  = " +estado +
+        return "Inscripcion{" +
+                "enrollmentId=" + enrollmentId +
+                ", employeeId=" + employeeId +
+                ", courseId=" + courseId +
+                ", enrollmentDate=" + enrollmentDate +
+                ", status='" + status + '\'' +
                 '}';
-
     }
 }

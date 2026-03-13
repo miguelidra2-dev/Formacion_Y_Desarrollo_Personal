@@ -4,50 +4,29 @@ import java.util.Date;
 
 public class SesionCapacitacion {
 
-    private int idSesion;
-    private String tema;
-    private Date fecha;
-    private int duracion;
+    private int sessionId;
+    private String topic;
+    private Date date;
+    private int duration;
 
-    public SesionCapacitacion() {
+    public SesionCapacitacion() {}
+
+    public SesionCapacitacion(int sessionId, String topic, Date date, int duration) {
+        this.sessionId = sessionId;
+        this.topic = topic;
+        this.date = date;
+        this.duration = duration;
     }
 
-    public SesionCapacitacion(int idSesion, String tema, Date fecha, int duracion) {
-        this.idSesion = idSesion;
-        this.tema = tema;
-        this.fecha = fecha;
-        this.duracion = duracion;
-    }
+    public int getSessionId() { return sessionId; }
+    public void setSessionId(int sessionId) { this.sessionId = sessionId; }
 
-    public int getIdSesion() {
-        return idSesion;
-    }
+    public String getTopic() { return topic; }
+    public void setTopic(String topic) { this.topic = topic; }
 
-    public void setIdSesion(int idSesion) {
-        this.idSesion = idSesion;
-    }
+    public Date getDate() { return date; }
+    public void setDate(Date date) { this.date = date; }
 
-    public String getTema() {
-        return tema;
-    }
-
-    public void setTema(String tema) {
-        this.tema = tema;
-    }
-
-    public Date getFecha() {
-        return fecha;
-    }
-
-    public void setFecha(Date fecha) {
-        this.fecha = fecha;
-    }
-
-    public int getDuracion() {
-        return duracion;
-    }
-
-    public void setDuracion(int duracion) {
-        this.duracion = duracion;
-    }
+    public int getDuration() { return duration; }
+    public void setDuration(int duration) { this.duration = duration; }
 }

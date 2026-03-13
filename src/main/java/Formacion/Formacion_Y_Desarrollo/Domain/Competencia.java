@@ -2,79 +2,59 @@ package Formacion.Formacion_Y_Desarrollo.Domain;
 
 public class Competencia {
 
-    private int idCompetencia;
-    private String nombre;
-    private String descripcion;
-    private String nivel;
-    private boolean activa;
+    private int competencyId;
+    private String name;
+    private String description;
+    private String level;
+    private boolean active;
 
-    public Competencia(){
-
+    // Empty constructor
+    public Competencia() {
     }
 
-    public Competencia(int idCompetencia, String nombre, String descripcion, String nivel, boolean activa) {
-        this.idCompetencia = idCompetencia;
-        this.nombre = nombre;
-        this.descripcion = descripcion;
-        this.nivel = nivel;
-        this.activa = activa;
+    // Constructor with parameters
+    public Competencia(int competencyId, String name, String description, String level, boolean active) {
+        this.competencyId = competencyId;
+        this.name = name;
+        this.description = description;
+        this.level = level;
+        this.active = active;
     }
 
-    public int getIdCompetencia() {
-        return idCompetencia;
+    // Getters and Setters
+    public int getCompetencyId() { return competencyId; }
+    public void setCompetencyId(int competencyId) { this.competencyId = competencyId; }
+
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+
+    public String getDescription() { return description; }
+    public void setDescription(String description) { this.description = description; }
+
+    public String getLevel() { return level; }
+    public void setLevel(String level) { this.level = level; }
+
+    public boolean isActive() { return active; }
+    public void setActive(boolean active) { this.active = active; }
+
+    // Methods to activate/deactivate
+    public void activateCompetency() {
+        this.active = true;
     }
 
-    public void setIdCompetencia(int idCompetencia) {
-        this.idCompetencia = idCompetencia;
+    public void deactivateCompetency() {
+        this.active = false;
     }
 
-    public String getNombre() {
-        return nombre;
-    }
-
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
-    }
-
-    public String getDescripcion() {
-        return descripcion;
-    }
-
-    public void setDescripcion(String descripcion) {
-        this.descripcion = descripcion;
-    }
-
-    public String getNivel() {
-        return nivel;
-    }
-
-    public void setNivel(String nivel) {
-        this.nivel = nivel;
-    }
-
-    public boolean isActiva() {
-        return activa;
-    }
-
-    public void setActiva(boolean activa) {
-        this.activa = activa;
-    }
-
-    public void activarCompetencia(){
-        this.activa = true;
-    }
-    public void desactivarCompetencia(){
-        this.activa = false;
-    }
+    // toString
     @Override
     public String toString() {
-        return "Competencia{"+
-                "idCompetencia =" + idCompetencia+
-                "nombre =" + nombre +
-                "descripcion =" + descripcion +
-                "nivel = " + nivel +
-                "activa =" + activa +
-                "}";
+        return "Competencia{" +
+                "competencyId=" + competencyId +
+                ", name='" + name + '\'' +
+                ", description='" + description + '\'' +
+                ", level='" + level + '\'' +
+                ", active=" + active +
+                '}';
     }
-
 }

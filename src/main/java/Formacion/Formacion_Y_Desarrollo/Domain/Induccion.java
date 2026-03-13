@@ -4,67 +4,79 @@ import java.time.LocalDate;
 import java.util.Objects;
 
 public class Induccion {
-    private Long idInduccion;
-    private Long empleadoId;
-    private LocalDate fechaInicio;
-    private LocalDate fechaFin;
+    private Long inductionId;
+    private Long employeeId;
+    private LocalDate startDate;
+    private LocalDate endDate;
     private String instructor;
-    private String estado;
-    private String observaciones;
+    private String status;
+    private String remarks;
 
-
+    // Empty constructor
     public Induccion() {}
 
-
-    public Induccion(Long idInduccion, Long empleadoId, LocalDate fechaInicio,
-                     LocalDate fechaFin, String instructor, String estado,
-                     String observaciones) {
-        this.idInduccion = idInduccion;
-        this.empleadoId = empleadoId;
-        this.fechaInicio = fechaInicio;
-        this.fechaFin = fechaFin;
+    // Constructor with parameters
+    public Induccion(Long inductionId, Long employeeId, LocalDate startDate,
+                     LocalDate endDate, String instructor, String status,
+                     String remarks) {
+        this.inductionId = inductionId;
+        this.employeeId = employeeId;
+        this.startDate = startDate;
+        this.endDate = endDate;
         this.instructor = instructor;
-        this.estado = estado;
-        this.observaciones = observaciones;
+        this.status = status;
+        this.remarks = remarks;
     }
 
-    public Long getIdInduccion() { return idInduccion; }
-    public void setIdInduccion(Long idInduccion) { this.idInduccion = idInduccion; }
+    // Getters and Setters
+    public Long getInductionId() { return inductionId; }
+    public void setInductionId(Long inductionId) { this.inductionId = inductionId; }
 
-    public Long getEmpleadoId() { return empleadoId; }
-    public void setEmpleadoId(Long empleadoId) { this.empleadoId = empleadoId; }
+    public Long getEmployeeId() { return employeeId; }
+    public void setEmployeeId(Long employeeId) { this.employeeId = employeeId; }
 
-    public LocalDate getFechaInicio() { return fechaInicio; }
-    public void setFechaInicio(LocalDate fechaInicio) { this.fechaInicio = fechaInicio; }
+    public LocalDate getStartDate() { return startDate; }
+    public void setStartDate(LocalDate startDate) { this.startDate = startDate; }
 
-    public LocalDate getFechaFin() { return fechaFin; }
-    public void setFechaFin(LocalDate fechaFin) { this.fechaFin = fechaFin; }
+    public LocalDate getEndDate() { return endDate; }
+    public void setEndDate(LocalDate endDate) { this.endDate = endDate; }
 
     public String getInstructor() { return instructor; }
     public void setInstructor(String instructor) { this.instructor = instructor; }
 
-    public String getEstado() { return estado; }
-    public void setEstado(String estado) { this.estado = estado; }
+    public String getStatus() { return status; }
+    public void setStatus(String status) { this.status = status; }
 
-    public String getObservaciones() { return observaciones; }
-    public void setObservaciones(String observaciones) { this.observaciones = observaciones; }
+    public String getRemarks() { return remarks; }
+    public void setRemarks(String remarks) { this.remarks = remarks; }
 
+    // equals
     @Override
-    public int hashCode() {
-        return Objects.hash(idInduccion, empleadoId);
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (!(o instanceof Induccion)) return false;
+        Induccion that = (Induccion) o;
+        return Objects.equals(inductionId, that.inductionId) &&
+                Objects.equals(employeeId, that.employeeId);
     }
 
-    // toString
+    // hashCode
+    @Override
+    public int hashCode() {
+        return Objects.hash(inductionId, employeeId);
+    }
+
+
     @Override
     public String toString() {
         return "Induccion{" +
-                "idInduccion=" + idInduccion +
-                ", empleadoId=" + empleadoId +
-                ", fechaInicio=" + fechaInicio +
-                ", fechaFin=" + fechaFin +
+                "inductionId=" + inductionId +
+                ", employeeId=" + employeeId +
+                ", startDate=" + startDate +
+                ", endDate=" + endDate +
                 ", instructor='" + instructor + '\'' +
-                ", estado='" + estado + '\'' +
-                ", observaciones='" + observaciones + '\'' +
+                ", status='" + status + '\'' +
+                ", remarks='" + remarks + '\'' +
                 '}';
     }
 }

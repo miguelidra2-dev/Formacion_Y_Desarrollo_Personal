@@ -2,69 +2,71 @@ package Formacion.Formacion_Y_Desarrollo.Domain;
 
 import java.time.LocalDate;
 
-public class Empleado extends Usuario{
+public class Empleado extends Usuario {
+
+    private LocalDate hireDate;
+    private String position;
+    private double salary;
+    private Departamento departamento; // stays as is
+    private String contractType;
+    private String educationLevel;
+    private int yearsOfService;
+    private Empleado manager;
 
 
-    private LocalDate fechaContratacion;
-    private String cargo;
-    private double salario;
-    private Departamento departamento;
-    private String tipoContrato;
-    private String nivelEducacion;
-    private int aniosServicio;
-    private Empleado jefe;
-
-    public Empleado(int idUsuario, String nombre, String apellido, String correoElectronico,
-                    String telefono, String numeroDocumento, String contrasena, String rol, boolean estado,
-                    LocalDate fechaCreacion, LocalDate fechaContratacion, String cargo, double salario,
-                    Departamento departamento, String tipoContrato, String nivelEducacion,
-                    int aniosServicio, Empleado jefe) {
-        super(idUsuario, nombre, apellido, correoElectronico, telefono, numeroDocumento, contrasena, rol, estado, fechaCreacion);
-        this.fechaContratacion = fechaContratacion;
-        this.cargo = cargo;
-        this.salario = salario;
+    public Empleado(int userId, String firstName, String lastName, String email,
+                    String phone, String documentNumber, String password, String role, boolean status,
+                    LocalDate creationDate, LocalDate hireDate, String position, double salary,
+                    Departamento departamento, String contractType, String educationLevel,
+                    int yearsOfService, Empleado manager) {
+        super(userId, firstName, lastName, email, phone, documentNumber, password, role, status, creationDate);
+        this.hireDate = hireDate;
+        this.position = position;
+        this.salary = salary;
         this.departamento = departamento;
-        this.tipoContrato = tipoContrato;
-        this.nivelEducacion = nivelEducacion;
-        this.aniosServicio = aniosServicio;
-        this.jefe = jefe;
+        this.contractType = contractType;
+        this.educationLevel = educationLevel;
+        this.yearsOfService = yearsOfService;
+        this.manager = manager;
     }
 
-    public LocalDate getFechaContratacion() {return fechaContratacion;}
-    public void setFechaContratacion(LocalDate fechaContratacion) {this.fechaContratacion = fechaContratacion;}
 
-    public String getCargo() {return cargo;}
-    public void setCargo(String cargo) {this.cargo = cargo;}
+    public LocalDate getHireDate() { return hireDate; }
+    public void setHireDate(LocalDate hireDate) { this.hireDate = hireDate; }
 
-    public double getSalario() {return salario;}
-    public void setSalario(double salario) {this.salario = salario;}
+    public String getPosition() { return position; }
+    public void setPosition(String position) { this.position = position; }
 
-    public Departamento getDepartamento() {return departamento;}
-    public void setDepartamento(Departamento departamento) {this.departamento = departamento;}
+    public double getSalary() { return salary; }
+    public void setSalary(double salary) { this.salary = salary; }
 
-    public String getTipoContrato() {return tipoContrato;}
-    public void setTipoContrato(String tipoContrato) {this.tipoContrato = tipoContrato;}
+    public Departamento getDepartamento() { return departamento; }
+    public void setDepartamento(Departamento departamento) { this.departamento = departamento; }
 
-    public String getNivelEducacion() {return nivelEducacion;}
-    public void setNivelEducacion(String nivelEducacion) {this.nivelEducacion = nivelEducacion;}
+    public String getContractType() { return contractType; }
+    public void setContractType(String contractType) { this.contractType = contractType; }
 
-    public int getAniosServicio() {return aniosServicio;}
-    public void setAniosServicio(int aniosServicio) {this.aniosServicio = aniosServicio;}
+    public String getEducationLevel() { return educationLevel; }
+    public void setEducationLevel(String educationLevel) { this.educationLevel = educationLevel; }
 
-    public Empleado getJefe() {return jefe;}
-    public void setJefe(Empleado jefe) {this.jefe = jefe;}
+    public int getYearsOfService() { return yearsOfService; }
+    public void setYearsOfService(int yearsOfService) { this.yearsOfService = yearsOfService; }
 
+    public Empleado getManager() { return manager; }
+    public void setManager(Empleado manager) { this.manager = manager; }
+
+    // toString
     @Override
     public String toString() {
         return "Empleado{" +
-                "fechaContratacion=" + fechaContratacion +
-                ", cargo='" + cargo + '\'' +
-                ", salario=" + salario +
+                "hireDate=" + hireDate +
+                ", position='" + position + '\'' +
+                ", salary=" + salary +
                 ", departamento=" + departamento +
-                ", tipoContrato='" + tipoContrato + '\'' +
-                ", nivelEducacion='" + nivelEducacion + '\'' +
-                ", aniosServicio=" + aniosServicio +
-                ", jefe=" + jefe +
+                ", contractType='" + contractType + '\'' +
+                ", educationLevel='" + educationLevel + '\'' +
+                ", yearsOfService=" + yearsOfService +
+                ", manager=" + manager +
                 '}';
     }
 }

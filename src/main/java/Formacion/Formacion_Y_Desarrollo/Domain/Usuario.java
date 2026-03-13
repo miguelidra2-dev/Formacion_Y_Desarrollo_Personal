@@ -4,76 +4,76 @@ import java.time.LocalDate;
 
 public class Usuario {
 
-    private int idUsuario;
-    private String nombre;
-    private String apellido;
-    private String correoElectronico;
-    private String telefono;
-    private String numeroDocumento;
-    private String contrasena;
-    private String rol;
-    private boolean estado;
-    private LocalDate fechaCreacion;
+    private int userId;
+    private String firstName;
+    private String lastName;
+    private String email;
+    private String phone;
+    private String documentNumber;
+    private String password;
+    private String role;
+    private boolean status;
+    private LocalDate creationDate;
 
-    public Usuario(int idUsuario, String nombre, String apellido,
-                   String correoElectronico, String telefono,
-                   String numeroDocumento, String contrasena, String rol,
-                   boolean estado, LocalDate fechaCreacion) {
-        this.idUsuario = idUsuario;
-        this.nombre = nombre;
-        this.apellido = apellido;
-        this.correoElectronico = correoElectronico;
-        this.telefono = telefono;
-        this.numeroDocumento = numeroDocumento;
-        this.contrasena = contrasena;
-        this.rol = rol;
-        this.estado = estado;
-        this.fechaCreacion = fechaCreacion;
+    public Usuario(int userId, String firstName, String lastName,
+                   String email, String phone,
+                   String documentNumber, String password, String role,
+                   boolean status, LocalDate creationDate) {
+        this.userId = userId;
+        this.firstName = firstName;
+        this.lastName = lastName;
+        this.email = email;
+        this.phone = phone;
+        this.documentNumber = documentNumber;
+        this.password = password;
+        this.role = role;
+        this.status = status;
+        this.creationDate = creationDate;
     }
 
-    public int getIdUsuario() {return idUsuario;}
-    public void setIdUsuario(int idUsuario) {this.idUsuario = idUsuario;}
+    public int getUserId() { return userId; }
+    public void setUserId(int userId) { this.userId = userId; }
 
-    public String getNombre() {return nombre;}
-    public void setNombre(String nombre) {this.nombre = nombre;}
+    public String getFirstName() { return firstName; }
+    public void setFirstName(String firstName) { this.firstName = firstName; }
 
-    public String getApellido() {return apellido;}
-    public void setApellido(String apellido) {this.apellido = apellido;}
+    public String getLastName() { return lastName; }
+    public void setLastName(String lastName) { this.lastName = lastName; }
 
-    public String getCorreoElectronico() {return correoElectronico;}
-    public void setCorreoElectronico(String correoElectronico) {this.correoElectronico = correoElectronico;}
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
 
-    public String getTelefono() {return telefono;}
-    public void setTelefono(String telefono) {this.telefono = telefono;}
+    public String getPhone() { return phone; }
+    public void setPhone(String phone) { this.phone = phone; }
 
-    public String getNumeroDocumento() {return numeroDocumento;}
-    public void setNumeroDocumento(String numeroDocumento) {this.numeroDocumento = numeroDocumento;}
+    public String getDocumentNumber() { return documentNumber; }
+    public void setDocumentNumber(String documentNumber) { this.documentNumber = documentNumber; }
 
-    public String getContrasena() {return contrasena;}
-    public void setContrasena(String contrasena) {this.contrasena = contrasena;}
+    public String getPassword() { return password; }
+    public void setPassword(String password) { this.password = password; }
 
-    public String getRol() {return rol;}
-    public void setRol(String rol) {this.rol = rol;}
+    public String getRole() { return role; }
+    public void setRole(String role) { this.role = role; }
 
-    public boolean isEstado() {return estado;}
-    public void setEstado(boolean estado) {this.estado = estado;}
+    public boolean isStatus() { return status; }
+    public void setStatus(boolean status) { this.status = status; }
 
-    public LocalDate getFechaCreacion() {return fechaCreacion;}
-    public void setFechaCreacion(LocalDate fechaCreacion) {this.fechaCreacion = fechaCreacion;}
+    public LocalDate getCreationDate() { return creationDate; }
+    public void setCreationDate(LocalDate creationDate) { this.creationDate = creationDate; }
 
     @Override
     public String toString() {
         return "Usuario{" +
-                "idUsuario=" + idUsuario +
-                ", nombre='" + nombre + '\'' +
-                ", apellido='" + apellido + '\'' +
-                ", correoElectronico='" + correoElectronico + '\'' +
-                ", telefono='" + telefono + '\'' +
-                ", numeroDocumento='" + numeroDocumento + '\'' +
-                ", contrasena='" + contrasena + '\'' +
-                ", rol='" + rol + '\'' +
-                ", estado=" + estado +
-                ", fechaCreacion=" + fechaCreacion +
+                "userId=" + userId +
+                ", firstName='" + firstName + '\'' +
+                ", lastName='" + lastName + '\'' +
+                ", email='" + email + '\'' +
+                ", phone='" + phone + '\'' +
+                ", documentNumber='" + documentNumber + '\'' +
+                ", password='" + password + '\'' +
+                ", role='" + role + '\'' +
+                ", status=" + status +
+                ", creationDate=" + creationDate +
                 '}';
     }
 }

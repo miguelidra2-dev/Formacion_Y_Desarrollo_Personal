@@ -2,69 +2,68 @@ package Formacion.Formacion_Y_Desarrollo.Domain;
 
 import java.time.LocalDate;
 
-public class Instructor extends Usuario{
+public class Instructor extends Usuario {
 
-    private String especialidad;
-    private int aniosExperiencia;
-    private String certificacion;
-    private String tipoInstructor;
-    private String nivelEducacion;
-    private String areaFormacion;
-    private double tarifaPorHora;
-    private String modalidad;
+    private String specialty;
+    private int yearsOfExperience;
+    private String certification;
+    private String instructorType;
+    private String educationLevel;
+    private String trainingArea;
+    private double hourlyRate;
+    private String modality;
 
-
-    public Instructor(int idUsuario, String nombre, String apellido, String correoElectronico,
-                      String telefono, String numeroDocumento, String contrasena, String rol,
-                      boolean estado, LocalDate fechaCreacion, String especialidad, int aniosExperiencia,
-                      String certificacion, String tipoInstructor, String nivelEducacion, String areaFormacion,
-                      double tarifaPorHora, String modalidad) {
-        super(idUsuario, nombre, apellido, correoElectronico, telefono, numeroDocumento, contrasena, rol, estado, fechaCreacion);
-        this.especialidad = especialidad;
-        this.aniosExperiencia = aniosExperiencia;
-        this.certificacion = certificacion;
-        this.tipoInstructor = tipoInstructor;
-        this.nivelEducacion = nivelEducacion;
-        this.areaFormacion = areaFormacion;
-        this.tarifaPorHora = tarifaPorHora;
-        this.modalidad = modalidad;
+    public Instructor(int userId, String firstName, String lastName, String email,
+                      String phone, String documentNumber, String password, String role,
+                      boolean status, LocalDate creationDate, String specialty, int yearsOfExperience,
+                      String certification, String instructorType, String educationLevel, String trainingArea,
+                      double hourlyRate, String modality) {
+        super(userId, firstName, lastName, email, phone, documentNumber, password, role, status, creationDate);
+        this.specialty = specialty;
+        this.yearsOfExperience = yearsOfExperience;
+        this.certification = certification;
+        this.instructorType = instructorType;
+        this.educationLevel = educationLevel;
+        this.trainingArea = trainingArea;
+        this.hourlyRate = hourlyRate;
+        this.modality = modality;
     }
 
-    public String getEspecialidad() {return especialidad;}
-    public void setEspecialidad(String especialidad) {this.especialidad = especialidad;}
+    public String getSpecialty() { return specialty; }
+    public void setSpecialty(String specialty) { this.specialty = specialty; }
 
-    public int getAniosExperiencia() {return aniosExperiencia;}
-    public void setAniosExperiencia(int aniosExperiencia) {this.aniosExperiencia = aniosExperiencia;}
+    public int getYearsOfExperience() { return yearsOfExperience; }
+    public void setYearsOfExperience(int yearsOfExperience) { this.yearsOfExperience = yearsOfExperience; }
 
-    public String getCertificacion() {return certificacion;}
-    public void setCertificacion(String certificacion) {this.certificacion = certificacion;}
+    public String getCertification() { return certification; }
+    public void setCertification(String certification) { this.certification = certification; }
 
-    public String getTipoInstructor() {return tipoInstructor;}
-    public void setTipoInstructor(String tipoInstructor) {this.tipoInstructor = tipoInstructor;}
+    public String getInstructorType() { return instructorType; }
+    public void setInstructorType(String instructorType) { this.instructorType = instructorType; }
 
-    public String getNivelEducacion() {return nivelEducacion;}
-    public void setNivelEducacion(String nivelEducacion) {this.nivelEducacion = nivelEducacion;}
+    public String getEducationLevel() { return educationLevel; }
+    public void setEducationLevel(String educationLevel) { this.educationLevel = educationLevel; }
 
-    public String getAreaFormacion() {return areaFormacion;}
-    public void setAreaFormacion(String areaFormacion) {this.areaFormacion = areaFormacion;}
+    public String getTrainingArea() { return trainingArea; }
+    public void setTrainingArea(String trainingArea) { this.trainingArea = trainingArea; }
 
-    public double getTarifaPorHora() {return tarifaPorHora;}
-    public void setTarifaPorHora(double tarifaPorHora) {this.tarifaPorHora = tarifaPorHora;}
+    public double getHourlyRate() { return hourlyRate; }
+    public void setHourlyRate(double hourlyRate) { this.hourlyRate = hourlyRate; }
 
-    public String getModalidad() {return modalidad;}
-    public void setModalidad(String modalidad) {this.modalidad = modalidad;}
+    public String getModality() { return modality; }
+    public void setModality(String modality) { this.modality = modality; }
 
     @Override
     public String toString() {
         return "Instructor{" +
-                "especialidad='" + especialidad + '\'' +
-                ", aniosExperiencia=" + aniosExperiencia +
-                ", certificacion='" + certificacion + '\'' +
-                ", tipoInstructor='" + tipoInstructor + '\'' +
-                ", nivelEducacion='" + nivelEducacion + '\'' +
-                ", areaFormacion='" + areaFormacion + '\'' +
-                ", tarifaPorHora=" + tarifaPorHora +
-                ", modalidad='" + modalidad + '\'' +
+                "specialty='" + specialty + '\'' +
+                ", yearsOfExperience=" + yearsOfExperience +
+                ", certification='" + certification + '\'' +
+                ", instructorType='" + instructorType + '\'' +
+                ", educationLevel='" + educationLevel + '\'' +
+                ", trainingArea='" + trainingArea + '\'' +
+                ", hourlyRate=" + hourlyRate +
+                ", modality='" + modality + '\'' +
                 '}';
     }
 }

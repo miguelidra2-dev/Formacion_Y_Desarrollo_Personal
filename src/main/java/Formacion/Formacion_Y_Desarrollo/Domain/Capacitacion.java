@@ -1,85 +1,51 @@
 package Formacion.Formacion_Y_Desarrollo.Domain;
 
 import java.util.Date;
-import java.util.ArrayList;
-import java.util.List;
 
 public class Capacitacion {
 
-    private int idCapacitacion;
-    private String nombre;
-    private String descripcion;
-    private Date fechaInicio;
-    private Date fechaFin;
-    private int duracionHoras;
-    private String modalidad;
+    private int trainingId;
+    private String name;
+    private String description;
+    private Date startDate;
+    private Date endDate;
+    private int durationHours;
+    private String modality;
+
 
     public Capacitacion() {
     }
 
-    public Capacitacion(int idCapacitacion, String nombre, String descripcion, Date fechaInicio, Date fechaFin, int duracionHoras, String modalidad) {
-        this.idCapacitacion = idCapacitacion;
-        this.nombre = nombre;
-        this.descripcion = descripcion;
-        this.fechaInicio = fechaInicio;
-        this.fechaFin = fechaFin;
-        this.duracionHoras = duracionHoras;
-        this.modalidad = modalidad;
+
+    public Capacitacion(int trainingId, String name, String description, Date startDate,
+                    Date endDate, int durationHours, String modality) {
+        this.trainingId = trainingId;
+        this.name = name;
+        this.description = description;
+        this.startDate = startDate;
+        this.endDate = endDate;
+        this.durationHours = durationHours;
+        this.modality = modality;
     }
 
-    public int getIdCapacitacion() {
-        return idCapacitacion;
-    }
+    public int getTrainingId() { return trainingId; }
+    public void setTrainingId(int trainingId) { this.trainingId = trainingId; }
 
-    public void setIdCapacitacion(int idCapacitacion) {
-        this.idCapacitacion = idCapacitacion;
-    }
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
 
-    public String getNombre() {
-        return nombre;
-    }
+    public String getDescription() { return description; }
+    public void setDescription(String description) { this.description = description; }
 
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
-    }
+    public Date getStartDate() { return startDate; }
+    public void setStartDate(Date startDate) { this.startDate = startDate; }
 
-    public String getDescripcion() {
-        return descripcion;
-    }
+    public Date getEndDate() { return endDate; }
+    public void setEndDate(Date endDate) { this.endDate = endDate; }
 
-    public void setDescripcion(String descripcion) {
-        this.descripcion = descripcion;
-    }
+    public int getDurationHours() { return durationHours; }
+    public void setDurationHours(int durationHours) { this.durationHours = durationHours; }
 
-    public Date getFechaInicio() {
-        return fechaInicio;
-    }
-
-    public void setFechaInicio(Date fechaInicio) {
-        this.fechaInicio = fechaInicio;
-    }
-
-    public Date getFechaFin() {
-        return fechaFin;
-    }
-
-    public void setFechaFin(Date fechaFin) {
-        this.fechaFin = fechaFin;
-    }
-
-    public int getDuracionHoras() {
-        return duracionHoras;
-    }
-
-    public void setDuracionHoras(int duracionHoras) {
-        this.duracionHoras = duracionHoras;
-    }
-
-    public String getModalidad() {
-        return modalidad;
-    }
-
-    public void setModalidad(String modalidad) {
-        this.modalidad = modalidad;
-    }
+    public String getModality() { return modality; }
+    public void setModality(String modality) { this.modality = modality; }
 }
