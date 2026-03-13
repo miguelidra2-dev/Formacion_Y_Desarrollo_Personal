@@ -7,7 +7,7 @@ public class Empleado extends Usuario {
     private LocalDate hireDate;
     private String position;
     private double salary;
-    private Departamento departamento; // stays as is
+    private Departament departament; // stays as is
     private String contractType;
     private String educationLevel;
     private int yearsOfService;
