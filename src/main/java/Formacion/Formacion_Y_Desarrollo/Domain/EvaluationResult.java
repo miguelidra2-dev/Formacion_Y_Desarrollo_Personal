@@ -1,0 +1,79 @@
+package Formacion.Formacion_Y_Desarrollo.Domain;
+
+public class EvaluationResult {
+
+    private int resultId;
+    private int evaluationId;
+    private String status;
+    private String learningLevel;
+    private String recommendations;
+    private boolean passed;
+
+    public EvaluationResult() {
+
+    }
+    public EvaluationResult(int resultId, int evaluationId, String status, String learningLevel, String recommendations, boolean passed) {
+        this.resultId = resultId;
+        this.evaluationId = evaluationId;
+        this.status = status;
+        this.learningLevel = learningLevel;
+        this.recommendations = recommendations;
+        this.passed = passed;
+    }
+    public void setPassed(boolean passed) {
+        this.passed = passed;
+    }
+
+    public void calculateResult() {
+        // logic to calculate result
+    }
+
+    public int getResultId() {
+        return resultId;
+    }
+
+    public void setResultId(int resultId) {
+        this.resultId = resultId;
+    }
+
+
+    public int getEvaluationId() {
+        return evaluationId;
+    }
+
+    public void setEvaluationId(int evaluationId) {
+        this.evaluationId = evaluationId;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public String getLearningLevel() {
+        return learningLevel;
+    }
+
+    public void setLearningLevel(String learningLevel) {
+        this.learningLevel = learningLevel;
+    }
+
+    public String getRecommendations() {
+        return recommendations;
+    }
+
+    public void setRecommendations(String recommendations) {
+        this.recommendations = recommendations;
+    }
+
+    public boolean isPassed() {
+        return passed;
+    }
+
+
+
+}
+
